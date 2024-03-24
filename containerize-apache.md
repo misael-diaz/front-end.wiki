@@ -20,3 +20,9 @@ and start the apache server:
 ```sh
 docker container run -dit -p 8081:80 --name http-server apache
 ```
+
+if you ever need to login to the server do so via the following command:
+
+```sh
+docker container exec -it http-server /bin/sh
+```
